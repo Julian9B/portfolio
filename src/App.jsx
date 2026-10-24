@@ -9,6 +9,7 @@ function App() {
 
         <nav className="header-nav" aria-label="Main navigation">
           <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
           <span className="availability">
             <span className="availability-dot" />
@@ -92,6 +93,65 @@ function App() {
             blends clarity, strategy, and a strong visual point of view to help
             ideas connect with people in meaningful ways.
           </p>
+        </div>
+      </section>
+
+      <section className="skills" id="skills" aria-labelledby="skills-title">
+        <div className="section-heading">
+          <p className="eyebrow">
+            <span className="eyebrow-line" />
+            SKILLS
+          </p>
+
+          <h2 id="skills-title">Tools, languages, and models I work with.</h2>
+        </div>
+
+        <div className="skills-grid">
+          <article className="skill-card">
+            <h3>Programming languages</h3>
+            <ul className="skill-list">
+              <li>C#</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>C++</li>
+            </ul>
+          </article>
+
+          <article className="skill-card">
+            <h3>Frameworks & libraries</h3>
+            <ul className="skill-list">
+              <li>ASP.NET Core MVC</li>
+              <li>Entity Framework</li>
+              <li>React</li>
+              <li>Vite</li>
+              <li>.NET MAUI</li>
+            </ul>
+          </article>
+
+          <article className="skill-card">
+            <h3>Programs &amp; tools</h3>
+            <ul className="skill-list">
+              <li>Figma</li>
+              <li>GitHub</li>
+              <li>Visual Studio</li>
+              <li>VS Code</li>
+              <li>Unity</li>
+              <li>Blender</li>
+            </ul>
+          </article>
+
+          <article className="skill-card">
+            <h3>AI models</h3>
+            <ul className="skill-list">
+              <li>ChatGPT</li>
+              <li>Claude</li>
+              <li>Gemini</li>
+              <li>GitHub Copilot</li>
+              <li>Midjourney</li>
+            </ul>
+          </article>
         </div>
       </section>
     </main>
