@@ -154,6 +154,55 @@ function App() {
           </article>
         </div>
       </section>
+
+      <section className="projects" id="projects" aria-labelledby="projects-title">
+        <div className="section-heading">
+          <p className="eyebrow">
+            <span className="eyebrow-line" />
+            SELECTED WORK
+          </p>
+
+          <h2 id="projects-title">A few things I’ve brought to life.</h2>
+        </div>
+
+        <div className="projects-grid">
+          <article className="project-card">
+            <div className="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85"
+                alt="Sunlight filtering through a quiet forest"
+                loading="lazy"
+              />
+              <span className="project-number">01</span>
+            </div>
+            <div className="project-copy">
+              <h3>Fieldnotes</h3>
+              <p>
+                A thoughtful digital journal for collecting small observations,
+                finding patterns, and making room for new ideas.
+              </p>
+            </div>
+          </article>
+
+          <article className="project-card">
+            <div className="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+                alt="Bright, welcoming shared creative workspace"
+                loading="lazy"
+              />
+              <span className="project-number">02</span>
+            </div>
+            <div className="project-copy">
+              <h3>Common Ground</h3>
+              <p>
+                A welcoming community platform that helps local creatives
+                discover collaborators, events, and places to make things.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
   )
 }
