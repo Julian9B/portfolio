@@ -63,10 +63,35 @@ function App() {
 
         <div className="hero-footer">
           <span>DESIGN WITH INTENTION. BUILT TO MATTER.</span>
-          <a href="#projects" aria-label="Scroll to projects">
+          <a href="#about" aria-label="Scroll to about section">
             <span>SCROLL TO EXPLORE</span>
             <span className="scroll-arrow" aria-hidden="true">↓</span>
           </a>
+        </div>
+      </section>
+
+      <section className="about" id="about" aria-labelledby="about-title">
+        <div className="about-media">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+            alt="Creative team collaborating around a table"
+          />
+        </div>
+
+        <div className="about-copy">
+          <p className="eyebrow">
+            <span className="eyebrow-line" />
+            ABOUT
+          </p>
+
+          <h2 id="about-title">Designing thoughtful brand experiences.</h2>
+
+          <p>
+            I’m a multidisciplinary designer and developer focused on crafting
+            elegant digital experiences that feel as good as they look. My work
+            blends clarity, strategy, and a strong visual point of view to help
+            ideas connect with people in meaningful ways.
+          </p>
         </div>
       </section>
     </main>
