@@ -477,7 +477,7 @@ h1 {
 }
 
 .contact-footer {
-  padding: 116px 0 22px;
+  padding: 48px 0 22px;
   border-top: 1px solid #303a31;
 }
 
@@ -702,7 +702,7 @@ a:focus-visible {
   }
 
   .contact-footer {
-    padding-top: 100px;
+    padding-top: 48px;
   }
 
   .contact-footer-main {
