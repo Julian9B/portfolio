@@ -1,3 +1,5 @@
+import resumePdf from './assets/resume.pdf'
+
 function App() {
   return (
     <main className="page-shell">
@@ -203,6 +205,47 @@ function App() {
           </article>
         </div>
       </section>
+      <footer className="contact-footer" id="contact" aria-labelledby="contact-title">
+        <div className="contact-footer-main">
+          <div className="contact-footer-copy">
+            <p className="eyebrow">
+              <span className="eyebrow-line" />
+              HAVE SOMETHING IN MIND?
+            </p>
+            <h2 id="contact-title">
+              Let’s make something <span className="headline-accent">great.</span>
+            </h2>
+          </div>
+
+          <nav className="contact-links" aria-label="Contact links">
+            <a href="mailto:julian.broniewski@gmail.com">
+              <span>Email</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/julian-broniewski-81137b438"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://github.com/Julian9B" target="_blank" rel="noreferrer">
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href={resumePdf} download="resume.pdf">
+              <span>Résumé PDF</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </nav>
+        </div>
+
+        <div className="contact-footer-bottom">
+          <span>DESIGN WITH INTENTION. BUILT TO MATTER.</span>
+          <a href="#top">BACK TO TOP ↑</a>
+        </div>
+      </footer>
     </main>
   )
 }

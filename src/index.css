@@ -467,6 +467,70 @@ h1 {
   padding: 0 0 92px;
 }
 
+.contact-footer {
+  padding: 68px 0 22px;
+  border-top: 1px solid #303a31;
+}
+
+.contact-footer-main {
+  padding-bottom: 58px;
+}
+
+.contact-footer-copy h2 {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 72px);
+  font-weight: 500;
+  letter-spacing: -0.075em;
+  line-height: 1.02;
+  white-space: nowrap;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.contact-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 140px;
+  min-height: 44px;
+  border-bottom: 1px solid #3a4539;
+  color: #dfe6d6;
+  font-size: 13px;
+  transition: color 180ms ease;
+}
+
+.contact-links a:hover {
+  color: #bac77e;
+}
+
+.contact-links a span:last-child {
+  font-size: 16px;
+}
+
+.contact-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 18px;
+  border-top: 1px solid #303a31;
+  color: #9ca79b;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+
+.contact-footer-bottom a {
+  transition: color 180ms ease;
+}
+
+.contact-footer-bottom a:hover {
+  color: #bac77e;
+}
+
 .section-heading {
   max-width: 700px;
   margin-bottom: 32px;
@@ -571,6 +635,10 @@ a:focus-visible {
   .projects-grid {
     gap: 18px;
   }
+
+  .contact-footer-main {
+    padding-bottom: 48px;
+  }
 }
 
 @media (max-width: 620px) {
@@ -612,6 +680,40 @@ a:focus-visible {
 
   .projects {
     padding-bottom: 72px;
+  }
+
+  .contact-footer {
+    padding-top: 52px;
+  }
+
+  .contact-footer-main {
+    padding-bottom: 40px;
+  }
+
+  .contact-footer-copy h2 {
+    font-size: clamp(20px, 6vw, 38px);
+  }
+
+  .contact-links {
+    gap: 10px;
+    margin-top: 24px;
+  }
+
+  .contact-links a {
+    width: 110px;
+    min-height: 42px;
+    gap: 4px;
+    font-size: 10px;
+  }
+
+  .contact-links a span:last-child {
+    font-size: 13px;
+  }
+
+  .contact-footer-bottom {
+    gap: 16px;
+    font-size: 7px;
+    line-height: 1.6;
   }
 
   .skill-card {
