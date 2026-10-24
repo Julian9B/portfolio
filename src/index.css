@@ -21,6 +21,7 @@
 html {
   min-width: 320px;
   scroll-behavior: smooth;
+  scroll-padding-top: 112px;
 }
 
 body {
@@ -38,14 +39,22 @@ a {
   width: min(100% - 112px, 1440px);
   min-height: 100vh;
   margin: 0 auto;
+  padding-top: 112px;
 }
 
 .site-header {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  z-index: 10;
+  width: inherit;
   height: 112px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid #303a31;
+  background: #111713;
+  transform: translateX(-50%);
 }
 
 .wordmark {
@@ -337,7 +346,7 @@ h1 {
   grid-template-columns: 0.78fr 1.22fr;
   align-items: center;
   gap: clamp(28px, 4vw, 64px);
-  padding: 42px 0 92px;
+  padding: 42px 0 44px;
 }
 
 .about-media {
@@ -390,7 +399,7 @@ h1 {
 }
 
 .projects {
-  padding: 0 0 92px;
+  padding: 48px 0 44px;
 }
 
 .projects-grid {
@@ -464,11 +473,11 @@ h1 {
 }
 
 .skills {
-  padding: 0 0 92px;
+  padding: 48px 0 44px;
 }
 
 .contact-footer {
-  padding: 68px 0 22px;
+  padding: 116px 0 22px;
   border-top: 1px solid #303a31;
 }
 
@@ -596,8 +605,13 @@ a:focus-visible {
 }
 
 @media (max-width: 900px) {
+  html {
+    scroll-padding-top: 88px;
+  }
+
   .page-shell {
     width: min(100% - 64px, 720px);
+    padding-top: 88px;
   }
 
   .site-header {
@@ -642,8 +656,13 @@ a:focus-visible {
 }
 
 @media (max-width: 620px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
   .page-shell {
     width: calc(100% - 40px);
+    padding-top: 76px;
   }
 
   .site-header {
@@ -679,11 +698,11 @@ a:focus-visible {
   }
 
   .projects {
-    padding-bottom: 72px;
+    padding-bottom: 24px;
   }
 
   .contact-footer {
-    padding-top: 52px;
+    padding-top: 100px;
   }
 
   .contact-footer-main {

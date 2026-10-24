@@ -10,8 +10,9 @@ function App() {
         </a>
 
         <nav className="header-nav" aria-label="Main navigation">
-          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
           <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
           <span className="availability">
             <span className="availability-dot" />
