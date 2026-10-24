@@ -5,8 +5,7 @@ function App() {
     <main className="page-shell">
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Portfolio home">
-          <span className="wordmark-mark">J.</span>
-          <span className="wordmark-label">DESIGN &amp; DEVELOPMENT</span>
+          <span className="wordmark-name">Julian Broniewski</span>
         </a>
 
         <nav className="header-nav" aria-label="Main navigation">
@@ -14,10 +13,15 @@ function App() {
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
-          <span className="availability">
-            <span className="availability-dot" />
-            Available for select work
-          </span>
+          <a
+            className="header-resume"
+            href={resumePdf}
+            download="resume.pdf"
+            aria-label="Download resume.pdf"
+          >
+            Resume
+            <span aria-hidden="true">↓</span>
+          </a>
         </nav>
       </header>
 
@@ -96,6 +100,11 @@ function App() {
             blends clarity, strategy, and a strong visual point of view to help
             ideas connect with people in meaningful ways.
           </p>
+
+          <div className="availability">
+            <span className="availability-dot" />
+            Available for select work
+          </div>
         </div>
       </section>
 

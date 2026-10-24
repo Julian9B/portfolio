@@ -63,19 +63,12 @@ a {
   gap: 13px;
 }
 
-.wordmark-mark {
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  border: 1px solid #dfe5d6;
-  border-radius: 50%;
+.wordmark-name {
   font-size: 20px;
-  font-weight: 600;
-  letter-spacing: -2px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
 }
 
-.wordmark-label,
 .eyebrow,
 .availability,
 .hero-footer,
@@ -84,11 +77,6 @@ a {
   font-family: 'DM Mono', monospace;
   font-size: 10px;
   letter-spacing: 0.08em;
-}
-
-.wordmark-label {
-  font-size: 9px;
-  letter-spacing: 0.12em;
 }
 
 .header-nav {
@@ -108,11 +96,33 @@ a {
   opacity: 0.58;
 }
 
+.header-nav .header-resume {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid #a1b386;
+  color: #dfe6d6;
+  font-size: 12px;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.header-nav .header-resume:hover {
+  background: #c2cd86;
+  color: #1d2923;
+  opacity: 1;
+}
+
+.header-resume span {
+  font-size: 15px;
+}
+
 .availability {
   display: flex;
   align-items: center;
   gap: 9px;
-  margin-left: 20px;
+  margin-top: 26px;
   color: #aab5a7;
   font-size: 9px;
   letter-spacing: 0.04em;
@@ -622,10 +632,6 @@ a:focus-visible {
     gap: 22px;
   }
 
-  .availability {
-    display: none;
-  }
-
   .hero {
     height: calc(100svh - 88px);
     min-height: calc(100svh - 88px);
@@ -669,23 +675,16 @@ a:focus-visible {
     height: 76px;
   }
 
-  .wordmark {
-    gap: 9px;
-  }
-
-  .wordmark-mark {
-    width: 36px;
-    height: 36px;
-    font-size: 18px;
-  }
-
-  .wordmark-label {
-    font-size: 7px;
-  }
-
   .header-nav {
-    gap: 17px;
-    font-size: 11px;
+    gap: 10px;
+    font-size: 10px;
+  }
+
+  .header-nav .header-resume {
+    min-height: 36px;
+    gap: 7px;
+    padding: 0 9px;
+    font-size: 10px;
   }
 
   .skills-grid {
