@@ -322,7 +322,7 @@ h1 {
 
 .about-media {
   position: relative;
-  width: min(100%, 360px);
+  width: min(100%, 280px);
   overflow: hidden;
   border: 1px solid #2d382e;
   border-radius: 50%;
