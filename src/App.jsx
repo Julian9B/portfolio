@@ -1,5 +1,37 @@
 import resumePdf from './assets/resume.pdf'
 
+function updateHeroOrbs(section, clientX, clientY) {
+  const orbs = section.querySelector('.hero-orbs')
+  if (!orbs) return
+
+  const bounds = section.getBoundingClientRect()
+  const x = (clientX - bounds.left) / bounds.width - 0.5
+  const y = (clientY - bounds.top) / bounds.height - 0.5
+
+  orbs.style.setProperty('--large-x', `${x * 4}px`)
+  orbs.style.setProperty('--large-y', `${y * 4}px`)
+  orbs.style.setProperty('--top-x', `${x * 12}px`)
+  orbs.style.setProperty('--top-y', `${y * 12}px`)
+  orbs.style.setProperty('--bottom-x', `${x * 28}px`)
+  orbs.style.setProperty('--bottom-y', `${y * 28}px`)
+}
+
+function resetHeroOrbs(section) {
+  const orbs = section.querySelector('.hero-orbs')
+  if (!orbs) return
+
+  for (const property of [
+    '--large-x',
+    '--large-y',
+    '--top-x',
+    '--top-y',
+    '--bottom-x',
+    '--bottom-y',
+  ]) {
+    orbs.style.setProperty(property, '0px')
+  }
+}
+
 function App() {
   return (
     <main className="page-shell">
@@ -25,7 +57,23 @@ function App() {
         </nav>
       </header>
 
-      <section className="hero" id="top" aria-labelledby="hero-title">
+      <section
+        className="hero"
+        id="top"
+        aria-labelledby="hero-title"
+        onPointerMove={(event) => {
+          if (event.pointerType !== 'touch') {
+            updateHeroOrbs(event.currentTarget, event.clientX, event.clientY)
+          }
+        }}
+        onPointerLeave={(event) => resetHeroOrbs(event.currentTarget)}
+      >
+        <div className="hero-orbs" aria-hidden="true">
+          <span className="hero-orb hero-orb-large" />
+          <span className="hero-orb hero-orb-top" />
+          <span className="hero-orb hero-orb-bottom" />
+        </div>
+
         <div className="hero-copy">
           <p className="eyebrow">
             <span className="eyebrow-line" />
@@ -33,11 +81,9 @@ function App() {
           </p>
 
           <h1 id="hero-title">
-            Good ideas
+            Good ideas deserve
             <br />
-            deserve a place
-            <br />
-            to <span className="headline-accent">land.</span>
+            a place to <span className="headline-accent">land.</span>
           </h1>
 
           <p className="hero-description">
@@ -55,18 +101,6 @@ function App() {
               <span aria-hidden="true">↗</span>
             </a>
           </div>
-        </div>
-
-        <div className="hero-art" aria-hidden="true">
-          <div className="art-orbit art-orbit-outer" />
-          <div className="art-orbit art-orbit-inner" />
-          <div className="art-disc">
-            <span className="art-disc-shine" />
-          </div>
-          <span className="art-star art-star-one">✳</span>
-          <span className="art-star art-star-two">✳</span>
-          <span className="art-caption">IDEAS IN MOTION</span>
-          <span className="art-coordinate">01 — 06</span>
         </div>
 
         <div className="hero-footer">
