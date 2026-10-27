@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import resumePdf from './assets/resume.pdf'
 
 function updateHeroOrbs(section, clientX, clientY) {
@@ -33,6 +34,8 @@ function resetHeroOrbs(section) {
 }
 
 function App() {
+  const [menuOpen, setMenuOpen] = useState(false)
+
   return (
     <main className="page-shell">
       <header className="site-header">
@@ -40,7 +43,28 @@ function App() {
           <span className="wordmark-name">Julian Broniewski</span>
         </a>
 
-        <nav className="header-nav" aria-label="Main navigation">
+        <button
+          className="menu-toggle"
+          type="button"
+          aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}
+          aria-expanded={menuOpen}
+          aria-controls="main-navigation"
+          onClick={() => setMenuOpen((isOpen) => !isOpen)}
+        >
+          <span className={`menu-toggle-icon${menuOpen ? ' is-open' : ''}`} aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
+        </button>
+
+        <nav
+          className="header-nav"
+          id="main-navigation"
+          aria-label="Main navigation"
+          data-open={menuOpen}
+          onClick={() => setMenuOpen(false)}
+        >
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
