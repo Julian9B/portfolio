@@ -95,13 +95,28 @@ a {
 }
 
 .header-nav > a,
+.header-nav > .resume-dropdown > summary,
 .button-text {
   transition: opacity 180ms ease;
 }
 
 .header-nav > a:hover,
+.header-nav > .resume-dropdown > summary:hover,
 .button-text:hover {
   opacity: 0.58;
+}
+
+.resume-dropdown {
+  position: relative;
+}
+
+.resume-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.resume-dropdown summary::-webkit-details-marker {
+  display: none;
 }
 
 .header-nav .header-resume {
@@ -122,8 +137,33 @@ a {
   opacity: 1;
 }
 
-.header-resume span {
+.header-resume span:last-child {
   font-size: 15px;
+}
+
+.resume-options {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 11;
+  min-width: 140px;
+  padding: 5px;
+  border: 1px solid #3a4539;
+  background: #171d19;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 25%);
+}
+
+.resume-options a {
+  display: block;
+  padding: 10px 12px;
+  color: #dfe6d6;
+  font-size: 12px;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.resume-options a:hover {
+  background: #253027;
+  color: #bac77e;
 }
 
 .availability {
@@ -490,6 +530,41 @@ h1 {
   transition: color 180ms ease;
 }
 
+.contact-links .resume-options a {
+  border-bottom: 0;
+}
+
+.contact-links .resume-dropdown {
+  width: 140px;
+}
+
+.contact-links .resume-dropdown summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  border-bottom: 1px solid #3a4539;
+  color: #dfe6d6;
+  font-size: 13px;
+  transition: color 180ms ease;
+}
+
+.contact-links .resume-dropdown summary:hover {
+  color: #bac77e;
+}
+
+.contact-links .resume-dropdown summary span:last-child {
+  font-size: 16px;
+}
+
+.resume-dropdown-footer .resume-options {
+  top: auto;
+  right: auto;
+  bottom: calc(100% + 8px);
+  left: 0;
+}
+
 .contact-links a:hover {
   color: #bac77e;
 }
@@ -569,7 +644,8 @@ h1 {
   letter-spacing: 0.02em;
 }
 
-a:focus-visible {
+a:focus-visible,
+.resume-dropdown summary:focus-visible {
   outline: 2px solid #bac77e;
   outline-offset: 5px;
 }

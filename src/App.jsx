@@ -1,5 +1,40 @@
 import { useState } from 'react'
-import resumePdf from './assets/resume.pdf'
+import resumeEnglishPdf from './assets/Julian_Broniewski_CV_eng.pdf'
+import resumePolishPdf from './assets/Julian_Broniewski_CV_pl.pdf'
+
+const resumeVersions = [
+  {
+    language: 'English',
+    fileName: 'Julian_Broniewski_CV_eng.pdf',
+    href: resumeEnglishPdf,
+  },
+  {
+    language: 'Polski',
+    fileName: 'Julian_Broniewski_CV_pl.pdf',
+    href: resumePolishPdf,
+  },
+]
+
+function ResumeDownload({ footer = false }) {
+  return (
+    <details className={`resume-dropdown${footer ? ' resume-dropdown-footer' : ''}`}>
+      <summary
+        className={footer ? undefined : 'header-resume'}
+        onClick={(event) => event.stopPropagation()}
+      >
+        <span>{footer ? 'Résumé PDF' : 'Resume'}</span>
+        <span aria-hidden="true">↓</span>
+      </summary>
+      <div className="resume-options" aria-label="Choose a resume language">
+        {resumeVersions.map(({ language, fileName, href }) => (
+          <a key={fileName} href={href} download={fileName}>
+            {language}
+          </a>
+        ))}
+      </div>
+    </details>
+  )
+}
 
 function updateHeroOrbs(section, clientX, clientY) {
   const orbs = section.querySelector('.hero-orbs')
@@ -69,15 +104,7 @@ function App() {
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
-          <a
-            className="header-resume"
-            href={resumePdf}
-            download="resume.pdf"
-            aria-label="Download resume.pdf"
-          >
-            Resume
-            <span aria-hidden="true">↓</span>
-          </a>
+          <ResumeDownload />
         </nav>
       </header>
 
@@ -302,10 +329,7 @@ function App() {
               <span>GitHub</span>
               <span aria-hidden="true">↗</span>
             </a>
-            <a href={resumePdf} download="resume.pdf">
-              <span>Résumé PDF</span>
-              <span aria-hidden="true">↓</span>
-            </a>
+            <ResumeDownload footer />
           </nav>
         </div>
 
