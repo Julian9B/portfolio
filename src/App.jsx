@@ -205,7 +205,7 @@ function App() {
 
         <div className="skills-grid">
           <article className="skill-card">
-            <h3>Programming languages</h3>
+            <h3>Programming & markup languages</h3>
             <ul className="skill-list">
               <li>C#</li>
               <li>HTML</li>
