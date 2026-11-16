@@ -439,8 +439,10 @@ h1 {
 
 .project-image::after {
   position: absolute;
-  inset: 45% 0 0;
-  background: linear-gradient(transparent, rgb(17 23 19 / 42%));
+  inset: 0;
+  background:
+    linear-gradient(0deg, rgb(17 23 19 / 42%), transparent 58%),
+    rgb(167 184 93 / 12%);
   content: '';
   pointer-events: none;
 }

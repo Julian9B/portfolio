@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import resumeEnglishPdf from './assets/Julian_Broniewski_CV_eng.pdf'
 import resumePolishPdf from './assets/Julian_Broniewski_CV_pl.pdf'
+import airbornePreview from './assets/airborne/preview.png'
+import zseeimPreview from './assets/zseeim/preview.png'
 
 const resumeVersions = [
   {
@@ -266,17 +268,16 @@ function App() {
           <article className="project-card">
             <div className="project-image">
               <img
-                src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85"
-                alt="Sunlight filtering through a quiet forest"
+                src={airbornePreview}
+                alt="A 3D-rendered airship flying above the sea in AIRBORNE."
                 loading="lazy"
               />
               <span className="project-number">01</span>
             </div>
             <div className="project-copy">
-              <h3>Fieldnotes</h3>
+              <h3>AIRBORNE</h3>
               <p>
-                A thoughtful digital journal for collecting small observations,
-                finding patterns, and making room for new ideas.
+                A Unity-based airship simulator, featuring 2D and 3D assets, physics, and dynamic systems.
               </p>
             </div>
           </article>
@@ -284,17 +285,16 @@ function App() {
           <article className="project-card">
             <div className="project-image">
               <img
-                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
-                alt="Bright, welcoming shared creative workspace"
+                src={zseeimPreview}
+                alt="The ZSEEiM secondary school building on a sunny day."
                 loading="lazy"
               />
               <span className="project-number">02</span>
             </div>
             <div className="project-copy">
-              <h3>Common Ground</h3>
+              <h3>ZSEEiM frontend</h3>
               <p>
-                A welcoming community platform that helps local creatives
-                discover collaborators, events, and places to make things.
+                Interface design for a high school website, with a focus on clarity and usability.
               </p>
             </div>
           </article>
