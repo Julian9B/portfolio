@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import pfpImage from './assets/pfp.webp'
 import resumeEnglishPdf from './assets/Julian_Broniewski_CV_eng.pdf'
 import resumePolishPdf from './assets/Julian_Broniewski_CV_pl.pdf'
 import airbornePreview from './assets/airborne/preview.png'
@@ -168,8 +169,8 @@ function App() {
       <section className="about" id="about" aria-labelledby="about-title">
         <div className="about-media">
           <img
-            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
-            alt="Creative team collaborating around a table"
+            src={pfpImage}
+            alt="Portrait of Julian Broniewski"
           />
         </div>
 
@@ -179,18 +180,23 @@ function App() {
             ABOUT
           </p>
 
-          <h2 id="about-title">Designing thoughtful brand experiences.</h2>
+          <h2 id="about-title">Creating thoughtful software.</h2>
 
           <p>
-            I’m a multidisciplinary designer and developer focused on crafting
-            elegant digital experiences that feel as good as they look. My work
-            blends clarity, strategy, and a strong visual point of view to help
-            ideas connect with people in meaningful ways.
+            I&apos;m a designer and developer who believes that every system should be organised, thoughtful and scalable, and that an appealing, intuitive and creative interface works wonders.
+          </p>
+
+          <p>
+            I am a graduate of a technical high school with a specialization in programming. My primary areas of interest are C# and JavaScript technologies, though I am also keen on expanding my skills in other environments.
+          </p>
+
+          <p>
+            I view artificial intelligence as a powerful assistant, but I never entrust it with full control over a project — I believe that strategic decisions, creativity, and code review should all remain in human hands.
           </p>
 
           <div className="availability">
             <span className="availability-dot" />
-            Available for select work
+            Available for an internship / part-time work
           </div>
         </div>
       </section>
