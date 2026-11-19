@@ -424,7 +424,13 @@ h1 {
 }
 
 .project-card {
+  display: block;
   min-width: 0;
+}
+
+.project-card:focus-visible {
+  outline: 2px solid #bac77e;
+  outline-offset: 7px;
 }
 
 .project-image {
@@ -485,6 +491,277 @@ h1 {
   color: #b0b8ad;
   font-size: 14px;
   line-height: 1.75;
+}
+
+.project-details {
+  padding: 0 0 72px;
+}
+
+.project-detail-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(32px, 6vw, 88px);
+  padding: 46px 0 76px;
+}
+
+.project-detail-heading h1 {
+  font-size: clamp(54px, 7vw, 92px);
+  overflow-wrap: anywhere;
+}
+
+.project-detail-summary {
+  max-width: 530px;
+  margin: 22px 0 0;
+  color: #b0b8ad;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.project-detail-meta {
+  display: grid;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.project-detail-meta > div {
+  display: grid;
+  gap: 10px;
+}
+
+.detail-label {
+  color: #9ca79b;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.13em;
+}
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.project-tech-list li {
+  padding: 7px 10px;
+  border: 1px solid #3a4539;
+  color: #d1d7c8;
+  font-size: 12px;
+}
+
+.project-detail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.project-detail-links a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 18px;
+  padding: 0 14px;
+  border: 1px solid #a1b386;
+  color: #dfe6d6;
+  font-size: 12px;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.project-detail-links a:hover {
+  background: #c2cd86;
+  color: #1d2923;
+}
+
+.project-detail-cover {
+  overflow: hidden;
+  border: 1px solid #2d382e;
+  background: #1a211c;
+  aspect-ratio: 1.12;
+}
+
+.project-detail-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: var(--image-tint-filter);
+}
+
+.project-overview {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 32px;
+  padding: 52px 0;
+  border-top: 1px solid #303a31;
+}
+
+.project-detail-section-heading {
+  max-width: 500px;
+}
+
+.project-detail-section-heading .eyebrow {
+  margin-bottom: 20px;
+}
+
+.project-detail-section-heading h2 {
+  margin: 0;
+  font-size: clamp(30px, 3.5vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.065em;
+  line-height: 1.08;
+}
+
+.project-overview > p {
+  max-width: 640px;
+  margin: 0;
+  color: #b0b8ad;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.project-gallery {
+  padding: 54px 0;
+  border-top: 1px solid #303a31;
+}
+
+.gallery-slide {
+  margin: 28px 0 0;
+}
+
+.gallery-frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #2d382e;
+  background: #171d19;
+}
+
+.gallery-frame > img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+}
+
+.gallery-caption {
+  margin-top: 12px;
+  color: #aab5a7;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.gallery-controls {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px;
+  border: 1px solid #3a4539;
+  background: rgb(17 23 19 / 90%);
+  color: #dfe6d6;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+}
+
+.gallery-controls button {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid #3a4539;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.gallery-controls button:hover {
+  background: #c2cd86;
+  color: #1d2923;
+}
+
+.gallery-thumbnails {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 12px 1px 5px;
+}
+
+.gallery-thumbnails button {
+  width: 112px;
+  min-width: 112px;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #3a4539;
+  background: #171d19;
+  cursor: pointer;
+  opacity: 0.65;
+  aspect-ratio: 1.6;
+  transition: border-color 180ms ease, opacity 180ms ease;
+}
+
+.gallery-thumbnails button.is-active,
+.gallery-thumbnails button:hover {
+  border-color: #bac77e;
+  opacity: 1;
+}
+
+.gallery-thumbnails img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.gallery-thumbnails button:focus-visible,
+.gallery-controls button:focus-visible {
+  outline: 2px solid #bac77e;
+  outline-offset: 3px;
+}
+
+.project-detail-lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  padding: 52px 0 20px;
+  border-top: 1px solid #303a31;
+}
+
+.project-detail-list ul {
+  display: grid;
+  gap: 0;
+  padding: 0;
+  margin: 26px 0 0;
+  list-style: none;
+}
+
+.project-detail-list li {
+  position: relative;
+  padding: 14px 0 14px 19px;
+  border-bottom: 1px solid #303a31;
+  color: #b0b8ad;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.project-detail-list li::before {
+  position: absolute;
+  top: 24px;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #bac77e;
+  content: '';
 }
 
 .skills {
@@ -692,6 +969,15 @@ a:focus-visible,
     gap: 18px;
   }
 
+  .project-detail-hero {
+    gap: 28px;
+  }
+
+  .project-overview {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
   .contact-footer-main {
     padding-bottom: 48px;
   }
@@ -798,6 +1084,49 @@ a:focus-visible,
   .projects-grid {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+
+  .project-details {
+    padding-top: 22px;
+  }
+
+  .project-detail-hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 36px 0 50px;
+  }
+
+  .project-detail-heading h1 {
+    font-size: clamp(48px, 13vw, 76px);
+  }
+
+  .project-detail-summary {
+    font-size: 14px;
+  }
+
+  .project-detail-cover {
+    aspect-ratio: 1.35;
+  }
+
+  .project-overview,
+  .project-gallery,
+  .project-detail-lists {
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .project-detail-lists {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .gallery-frame {
+    min-height: 0;
+  }
+
+  .gallery-thumbnails button {
+    width: 86px;
+    min-width: 86px;
   }
 
   .projects {

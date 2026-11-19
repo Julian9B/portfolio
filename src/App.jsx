@@ -1,9 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import pfpImage from './assets/pfp.webp'
 import resumeEnglishPdf from './assets/Julian_Broniewski_CV_eng.pdf'
 import resumePolishPdf from './assets/Julian_Broniewski_CV_pl.pdf'
-import airbornePreview from './assets/airborne/preview.png'
-import zseeimPreview from './assets/zseeim/preview.png'
+import ProjectDetails from './ProjectDetails.jsx'
+import { projects } from './projects.js'
 
 const resumeVersions = [
   {
@@ -73,6 +73,33 @@ function resetHeroOrbs(section) {
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const [projectId, setProjectId] = useState(() => getProjectIdFromHash())
+  const activeProject = projects.find((project) => project.id === projectId)
+
+  useEffect(() => {
+    function syncProjectFromHash() {
+      setProjectId(getProjectIdFromHash())
+    }
+
+    window.addEventListener('hashchange', syncProjectFromHash)
+    return () => window.removeEventListener('hashchange', syncProjectFromHash)
+  }, [])
+
+  useEffect(() => {
+    if (activeProject) {
+      window.scrollTo({ top: 0, behavior: 'instant' })
+      return
+    }
+
+    if (!window.location.hash) return
+
+    const targetId = window.location.hash.slice(1)
+    window.requestAnimationFrame(() => {
+      document.getElementById(targetId)?.scrollIntoView({
+        behavior: targetId === 'projects' ? 'instant' : 'smooth',
+      })
+    })
+  }, [activeProject])
 
   return (
     <main className="page-shell">
@@ -103,14 +130,22 @@ function App() {
           data-open={menuOpen}
           onClick={() => setMenuOpen(false)}
         >
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          {activeProject ? (
+            <a href="#projects">← All projects</a>
+          ) : (
+            <>
+              <a href="#about">About</a>
+              <a href="#skills">Skills</a>
+              <a href="#projects">Projects</a>
+              <a href="#contact">Contact</a>
+            </>
+          )}
           <ResumeDownload />
         </nav>
       </header>
 
+      {activeProject ? <ProjectDetails key={activeProject.id} project={activeProject} /> : (
+        <>
       <section
         className="hero"
         id="top"
@@ -271,41 +306,26 @@ function App() {
         </div>
 
         <div className="projects-grid">
-          <article className="project-card">
+          {projects.map((project) => (
+          <a className="project-card" href={`#project/${project.id}`} key={project.id}>
             <div className="project-image">
               <img
-                src={airbornePreview}
-                alt="A 3D-rendered airship flying above the sea in AIRBORNE."
+                src={project.cover}
+                alt={project.coverAlt}
                 loading="lazy"
               />
-              <span className="project-number">01</span>
+              <span className="project-number">{project.number}</span>
             </div>
             <div className="project-copy">
-              <h3>AIRBORNE</h3>
-              <p>
-                A Unity-based airship simulator, featuring 2D and 3D assets, physics, and dynamic systems.
-              </p>
+              <h3>{project.title}</h3>
+              <p>{project.summary}</p>
             </div>
-          </article>
-
-          <article className="project-card">
-            <div className="project-image">
-              <img
-                src={zseeimPreview}
-                alt="The ZSEEiM secondary school building on a sunny day."
-                loading="lazy"
-              />
-              <span className="project-number">02</span>
-            </div>
-            <div className="project-copy">
-              <h3>ZSEEiM frontend</h3>
-              <p>
-                Interface design for a high school website, with a focus on clarity and usability.
-              </p>
-            </div>
-          </article>
+          </a>
+          ))}
         </div>
       </section>
+        </>
+      )}
       <footer className="contact-footer" id="contact" aria-labelledby="contact-title">
         <div className="contact-footer-main">
           <div className="contact-footer-copy">
@@ -341,11 +361,18 @@ function App() {
 
         <div className="contact-footer-bottom">
           <span>DESIGN WITH INTENTION. BUILT TO MATTER.</span>
-          <a href="#top">BACK TO TOP ↑</a>
+          <a href={activeProject ? '#projects' : '#top'}>
+            {activeProject ? 'ALL PROJECTS ↑' : 'BACK TO TOP ↑'}
+          </a>
         </div>
       </footer>
     </main>
   )
+}
+
+function getProjectIdFromHash() {
+  const match = window.location.hash.match(/^#project\/([^/]+)$/)
+  return match ? match[1] : null
 }
 
 export default App
