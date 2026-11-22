@@ -1158,6 +1158,14 @@ a:focus-visible,
     font-size: 14px;
   }
 
+  .contact-links .resume-dropdown {
+    width: 100%;
+  }
+
+  .contact-links .resume-dropdown summary {
+    font-size: 14px;
+  }
+
   .contact-links a span:last-child {
     font-size: 16px;
   }
