@@ -166,28 +166,25 @@ function App() {
         <div className="hero-copy">
           <p className="eyebrow">
             <span className="eyebrow-line" />
-            INDEPENDENT CREATIVE
+            DESIGNER & DEVELOPER
           </p>
 
           <h1 id="hero-title">
-            Good ideas deserve
+            Ready to create
             <br />
-            a place to <span className="headline-accent">land.</span>
+            what comes <span className="headline-accent">next.</span>
           </h1>
 
           <p className="hero-description">
-            I craft thoughtful digital experiences that bring clarity to
-            complex ideas and a little more feeling to the everyday.
+            I believe that every system should be organised, thoughtful and scalable, and that an appealing, intuitive and creative interface works wonders.
           </p>
 
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">
-              Explore my work
-              <span aria-hidden="true">↗</span>
+              What I work on
             </a>
             <a className="button button-text" href="#contact">
               Get in touch
-              <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
@@ -216,10 +213,6 @@ function App() {
           </p>
 
           <h2 id="about-title">Creating thoughtful software.</h2>
-
-          <p>
-            I&apos;m a designer and developer who believes that every system should be organised, thoughtful and scalable, and that an appealing, intuitive and creative interface works wonders.
-          </p>
 
           <p>
             I am a graduate of a technical high school with a specialization in programming. My primary areas of interest are C# and JavaScript technologies, though I am also keen on expanding my skills in other environments.
