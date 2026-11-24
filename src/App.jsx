@@ -190,7 +190,7 @@ function App() {
         </div>
 
         <div className="hero-footer">
-          <span>DESIGN WITH INTENTION. BUILT TO MATTER.</span>
+          <span>VERSATILITY. DILIGENCE. COMMITMENT.</span>
           <a href="#about" aria-label="Scroll to about section">
             <span>SCROLL TO EXPLORE</span>
             <span className="scroll-arrow" aria-hidden="true">↓</span>
@@ -327,7 +327,7 @@ function App() {
               HAVE SOMETHING IN MIND?
             </p>
             <h2 id="contact-title">
-              Let’s make something <span className="headline-accent">great.</span>
+              Let’s create <span className="headline-accent">together.</span>
             </h2>
           </div>
 
@@ -353,7 +353,10 @@ function App() {
         </div>
 
         <div className="contact-footer-bottom">
-          <span>DESIGN WITH INTENTION. BUILT TO MATTER.</span>
+          <span className="copyright-credit">
+            <span className="copyright-symbol" aria-hidden="true">&copy;</span>
+            <span>2026 JULIAN BRONIEWSKI</span>
+          </span>
           <a href={activeProject ? '#projects' : '#top'}>
             {activeProject ? 'ALL PROJECTS ↑' : 'BACK TO TOP ↑'}
           </a>
