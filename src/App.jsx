@@ -4,6 +4,7 @@ import resumeEnglishPdf from './assets/Julian_Broniewski_CV_eng.pdf'
 import resumePolishPdf from './assets/Julian_Broniewski_CV_pl.pdf'
 import ProjectDetails from './ProjectDetails.jsx'
 import { projects } from './projects.js'
+import { skills } from './skills.js'
 
 const resumeVersions = [
   {
@@ -236,55 +237,20 @@ function App() {
             SKILLS
           </p>
 
-          <h2 id="skills-title">Tools, languages, and models I work with.</h2>
+          <h2 id="skills-title">Tools, languages, and AI I work with.</h2>
         </div>
 
         <div className="skills-grid">
-          <article className="skill-card">
-            <h3>Programming & markup languages</h3>
-            <ul className="skill-list">
-              <li>C#</li>
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-              <li>PHP</li>
-              <li>C++</li>
-            </ul>
-          </article>
-
-          <article className="skill-card">
-            <h3>Frameworks & libraries</h3>
-            <ul className="skill-list">
-              <li>ASP.NET Core MVC</li>
-              <li>Entity Framework</li>
-              <li>React</li>
-              <li>Vite</li>
-              <li>.NET MAUI</li>
-            </ul>
-          </article>
-
-          <article className="skill-card">
-            <h3>Programs &amp; tools</h3>
-            <ul className="skill-list">
-              <li>Figma</li>
-              <li>GitHub</li>
-              <li>Visual Studio</li>
-              <li>VS Code</li>
-              <li>Unity</li>
-              <li>Blender</li>
-            </ul>
-          </article>
-
-          <article className="skill-card">
-            <h3>AI models</h3>
-            <ul className="skill-list">
-              <li>ChatGPT</li>
-              <li>Claude</li>
-              <li>Gemini</li>
-              <li>GitHub Copilot</li>
-              <li>Midjourney</li>
-            </ul>
-          </article>
+          {skills.map(({ title, items }) => (
+            <article className="skill-card" key={title}>
+              <h3>{title}</h3>
+              <ul className="skill-list">
+                {items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
         </div>
       </section>
 
