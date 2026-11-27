@@ -19,8 +19,10 @@ function ProjectGallery({ project }) {
       </div>
 
       <figure className="gallery-slide">
-        <div className="gallery-frame">
-          <img src={image.src} alt={image.alt} />
+        <div className="gallery-visual">
+          <div className="gallery-frame">
+            <img src={image.src} alt={image.alt} />
+          </div>
           {project.gallery.length > 1 && (
             <div className="gallery-controls">
               <button type="button" onClick={() => showImage(-1)} aria-label="Show previous image">
