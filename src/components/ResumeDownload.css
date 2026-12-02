@@ -1,0 +1,113 @@
+.resume-dropdown {
+  position: relative;
+}
+
+.resume-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.resume-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.header-nav .header-resume {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid var(--color-accent-line);
+  color: var(--color-text-strong);
+  font-size: 12px;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.header-nav .header-resume:hover {
+  background: var(--color-accent-button);
+  color: var(--color-ink);
+  opacity: 1;
+}
+
+.header-resume span:last-child {
+  font-size: 15px;
+}
+
+.resume-options {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 11;
+  min-width: 140px;
+  padding: 5px;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-surface);
+  box-shadow: 0 12px 28px var(--color-shadow);
+}
+
+.resume-options a {
+  display: block;
+  padding: 10px 12px;
+  color: var(--color-text-strong);
+  font-size: 12px;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.resume-options a:hover {
+  background: var(--color-hover-fill);
+  color: var(--color-accent);
+}
+
+.contact-links .resume-options a {
+  border-bottom: 0;
+}
+
+.contact-links .resume-dropdown {
+  width: 140px;
+}
+
+.contact-links .resume-dropdown summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  border-bottom: 1px solid var(--color-border-subtle);
+  color: var(--color-text-strong);
+  font-size: 13px;
+  transition: color 180ms ease;
+}
+
+.contact-links .resume-dropdown summary:hover {
+  color: var(--color-accent);
+}
+
+.contact-links .resume-dropdown summary span:last-child {
+  font-size: 16px;
+}
+
+.resume-dropdown-footer .resume-options {
+  top: auto;
+  right: auto;
+  bottom: calc(100% + 8px);
+  left: 0;
+}
+
+@media (max-width: 620px) {
+  .header-nav .header-resume {
+    align-self: flex-start;
+    min-height: 44px;
+    gap: 7px;
+    margin-top: 12px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .contact-links .resume-dropdown {
+    width: 100%;
+  }
+
+  .contact-links .resume-dropdown summary {
+    font-size: 14px;
+  }
+}

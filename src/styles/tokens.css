@@ -1,0 +1,84 @@
+:root {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  --color-bg: #111713;
+  --color-surface: #171d19;
+  --color-surface-raised: #1a211c;
+  --color-surface-glass: rgb(23 29 25 / 80%);
+  --color-text: #ecefe4;
+  --color-text-strong: #dfe6d6;
+  --color-text-soft: #e5eadf;
+  --color-text-chip: #d1d7c8;
+  --color-muted: #b0b8ad;
+  --color-muted-label: #aab5a7;
+  --color-muted-dim: #9ca79b;
+  --color-accent: #bac77e;
+  --color-accent-button: #c2cd86;
+  --color-accent-button-hover: #d0dba0;
+  --color-accent-line: #a1b386;
+  --color-accent-dot: #a7b85d;
+  --color-ink: #1d2923;
+  --color-border: #303a31;
+  --color-border-subtle: #3a4539;
+  --color-border-frame: #2d382e;
+  --color-border-arrow: #424d42;
+  --color-hover-fill: #253027;
+  --color-skill-chip: rgb(163 175 119 / 8%);
+  --color-skill-inset: rgb(157 166 122 / 6%);
+  --color-shadow: rgb(0 0 0 / 25%);
+  --color-portrait-shadow: rgb(0 0 0 / 18%);
+  --color-dot-glow: rgb(167 184 93 / 15%);
+  --color-controls-bg: rgb(17 23 19 / 90%);
+  --color-orb-large-highlight: #24352a;
+  --color-orb-large-shadow: #1b2821;
+  --color-orb-top-highlight: #2a3526;
+  --color-orb-top-shadow: #202a20;
+  --color-orb-bottom-highlight: #263638;
+  --color-orb-bottom-shadow: #1d2b2c;
+
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --header-height: 112px;
+  --page-gutter: 112px;
+  --page-max-width: 1440px;
+  --section-padding: 48px 0 44px;
+  --label-size: 10px;
+  --label-tracking: 0.13em;
+
+  --image-tint-filter: saturate(0.78) contrast(1.04);
+  --image-tint-overlay:
+    linear-gradient(0deg, rgb(17 23 19 / 24%), transparent 58%),
+    rgb(167 184 93 / 6%);
+
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg);
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --header-height: 88px;
+    --page-gutter: 64px;
+    --page-max-width: 720px;
+  }
+}
+
+@media (max-width: 620px) {
+  :root {
+    --header-height: 76px;
+    --page-gutter: 40px;
+  }
+}
