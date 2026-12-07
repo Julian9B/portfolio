@@ -113,16 +113,7 @@ export const projects = [
     coverAlt: 'The ZSEEiM secondary school building on a sunny day.',
     timeline: '2025 — 2025',
     technologies: ['Figma', 'HTML', 'CSS', 'JavaScript'],
-    links: [
-      {
-        label: 'GitHub repository',
-        href: 'https://github.com/Julian9B/zseeim-frontend',
-      },
-      {
-        label: 'Figma prototype',
-        href: 'https://www.figma.com/design/3J7LEYQO8uK3zt6123ukt5/ZSEEIM---frontend?t=kFNEn4GiyKZoV49e-1',
-      },
-    ],
+    links: [],
     overview:
       'During my education at the ZSEEiM secondary school, I took part in a project to redesign the school\'s website. The goal was to create a more modern and user-friendly interface, while also ensuring that the content was well-organized and easy to navigate. My contributions included creating a Figma prototype of the website\'s landing page, along with a couple of sub-pages, as well as implementing the design in HTML, CSS, and JavaScript, which was later further refined and integrated into the final website as dynamic components and stylesheets. I am very satisfied with what we were able to achieve in terms of simplifying and modernizing the design, as well as responsiveness of the proposed solution.',
     selfMade: [

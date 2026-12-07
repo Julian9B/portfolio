@@ -13,6 +13,6 @@ export const skills = [
   },
   {
     title: 'Artificial Intelligence',
-    items: ['GitHub Copilot', 'ChatGPT', 'Claude', 'Gemini', 'Nano Banana 2'],
+    items: ['GitHub Copilot', 'Codex', 'Grok Build', 'Gemini'],
   },
 ]
