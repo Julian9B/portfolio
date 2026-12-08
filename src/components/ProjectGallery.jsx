@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { copyText } from '../content.js'
 import Eyebrow from './Eyebrow.jsx'
 import './ProjectGallery.css'
 
@@ -13,8 +14,8 @@ export default function ProjectGallery({ project }) {
   return (
     <section className="project-gallery" aria-labelledby="gallery-title">
       <div className="project-detail-section-heading">
-        <Eyebrow>GALLERY</Eyebrow>
-        <h2 id="gallery-title">A closer look.</h2>
+        <Eyebrow>{copyText.gallery.eyebrow}</Eyebrow>
+        <h2 id="gallery-title">{copyText.gallery.heading}</h2>
       </div>
 
       <figure className="gallery-slide">
@@ -24,13 +25,21 @@ export default function ProjectGallery({ project }) {
           </div>
           {project.gallery.length > 1 && (
             <div className="gallery-controls">
-              <button type="button" onClick={() => showImage(-1)} aria-label="Show previous image">
+              <button
+                type="button"
+                onClick={() => showImage(-1)}
+                aria-label={copyText.gallery.previousImageLabel}
+              >
                 ←
               </button>
               <span aria-live="polite">
                 {String(activeImage + 1).padStart(2, '0')} / {String(project.gallery.length).padStart(2, '0')}
               </span>
-              <button type="button" onClick={() => showImage(1)} aria-label="Show next image">
+              <button
+                type="button"
+                onClick={() => showImage(1)}
+                aria-label={copyText.gallery.nextImageLabel}
+              >
                 →
               </button>
             </div>
@@ -38,13 +47,15 @@ export default function ProjectGallery({ project }) {
         </div>
         <figcaption className="gallery-caption">{image.caption}</figcaption>
       </figure>
-      <div className="gallery-thumbnails" aria-label="Choose a gallery image">
+      <div className="gallery-thumbnails" aria-label={copyText.gallery.chooseImageLabel}>
         {project.gallery.map((galleryImage, index) => (
           <button
             className={index === activeImage ? 'is-active' : ''}
             key={galleryImage.src}
             type="button"
-            aria-label={`Show image ${index + 1}: ${galleryImage.alt}`}
+            aria-label={copyText.gallery.showImageLabel
+              .replace('{index}', String(index + 1))
+              .replace('{alt}', galleryImage.alt)}
             aria-pressed={index === activeImage}
             onClick={() => setActiveImage(index)}
           >

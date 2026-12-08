@@ -1,0 +1,39 @@
+{
+  "language": "en",
+  "name": "Julian Broniewski",
+  "availability": "Available for an internship / part-time work",
+  "year": "2026",
+  "seo": {
+    "title": "Julian Broniewski — Designer & Developer",
+    "description": "Portfolio of Julian Broniewski, a designer and developer creating organised, thoughtful, and scalable software.",
+    "themeColor": "#111713"
+  },
+  "resumeVersions": [
+    {
+      "language": "English",
+      "fileName": "Julian_Broniewski_CV_eng.pdf",
+      "asset": "resumes/Julian_Broniewski_CV_eng.pdf"
+    },
+    {
+      "language": "Polski",
+      "fileName": "Julian_Broniewski_CV_pl.pdf",
+      "asset": "resumes/Julian_Broniewski_CV_pl.pdf"
+    }
+  ],
+  "contactLinks": [
+    {
+      "label": "Email",
+      "href": "mailto:julian.broniewski@gmail.com"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/julian-broniewski-81137b438",
+      "external": true
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Julian9B",
+      "external": true
+    }
+  ]
+}

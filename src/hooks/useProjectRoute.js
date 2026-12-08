@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { projects } from '../data/projects.js'
+import { projects } from '../content.js'
 
 function readProjectId() {
   const match = window.location.hash.match(/^#project\/([^/]+)$/)

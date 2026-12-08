@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { site } from '../data/site.js'
+import { copyText, site } from '../content.js'
 import ResumeDownload from './ResumeDownload.jsx'
 import './SiteHeader.css'
 
@@ -46,7 +46,7 @@ export default function SiteHeader({ activeProject }) {
 
   return (
     <header className="site-header" ref={headerRef} onClick={closeMenuOnNavigation}>
-      <a className="wordmark" href="#top" aria-label="Portfolio home">
+      <a className="wordmark" href="#top" aria-label={copyText.header.homeLabel}>
         <span className="wordmark-name">{site.name}</span>
       </a>
 
@@ -54,7 +54,7 @@ export default function SiteHeader({ activeProject }) {
         className="menu-toggle"
         ref={menuToggleRef}
         type="button"
-        aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}
+        aria-label={menuOpen ? copyText.header.closeMenuLabel : copyText.header.openMenuLabel}
         aria-expanded={menuOpen}
         aria-controls="main-navigation"
         onClick={() => setMenuOpen((isOpen) => !isOpen)}
@@ -69,18 +69,15 @@ export default function SiteHeader({ activeProject }) {
       <nav
         className="header-nav"
         id="main-navigation"
-        aria-label="Main navigation"
+        aria-label={copyText.header.navigationLabel}
         data-open={menuOpen}
       >
         {activeProject ? (
-          <a href="#projects">← All projects</a>
+          <a href="#projects">{copyText.header.allProjectsLabel}</a>
         ) : (
-          <>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-          </>
+          copyText.header.navigationLinks.map(({ label, href }) => (
+            <a href={href} key={href}>{label}</a>
+          ))
         )}
         <ResumeDownload />
       </nav>

@@ -1,4 +1,5 @@
 import { useRef } from 'react'
+import { copyText } from '../content.js'
 import Eyebrow from './Eyebrow.jsx'
 import './Hero.css'
 
@@ -49,32 +50,31 @@ export default function Hero() {
       </div>
 
       <div className="hero-copy">
-        <Eyebrow>DESIGNER & DEVELOPER</Eyebrow>
+        <Eyebrow>{copyText.hero.eyebrow}</Eyebrow>
 
         <h1 id="hero-title">
-          Ready to create
+          {copyText.hero.headingFirstLine}
           <br />
-          what comes <span className="headline-accent">next.</span>
+          {copyText.hero.headingSecondLine}{' '}
+          <span className="headline-accent">{copyText.hero.headingAccent}</span>
         </h1>
 
-        <p className="hero-description">
-          I believe that every system should be organised, thoughtful and scalable, and that an appealing, intuitive and creative interface works wonders.
-        </p>
+        <p className="hero-description">{copyText.hero.description}</p>
 
         <div className="hero-actions">
           <a className="button button-primary" href="#projects">
-            What I work on
+            {copyText.hero.projectsAction}
           </a>
           <a className="button button-text" href="#contact">
-            Get in touch
+            {copyText.hero.contactAction}
           </a>
         </div>
       </div>
 
       <div className="hero-footer">
-        <span>VERSATILITY. DILIGENCE. COMMITMENT.</span>
-        <a href="#about" aria-label="Scroll to about section">
-          <span>SCROLL TO EXPLORE</span>
+        <span>{copyText.hero.footerStatement}</span>
+        <a href="#about" aria-label={copyText.hero.scrollAriaLabel}>
+          <span>{copyText.hero.scrollLabel}</span>
           <span className="scroll-arrow" aria-hidden="true">↓</span>
         </a>
       </div>

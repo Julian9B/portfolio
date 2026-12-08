@@ -31,15 +31,14 @@ npm run lint     # Check the code with Oxlint
 
 ## Project structure
 
-- `src/components/` — website components
-- `src/data/` — website content and project data
-- `src/assets/` — project images, profile photo, and CV files
-- `public/` — static files served directly by Vite
+- `src/` — application code and the content-to-asset adapter
+- `content/` — rights-reserved site copy, project and skills data, and portfolio assets
+- `public/` — third-party notices and files served directly by Vite
 
-## Copyright and use
+## Licensing and rights
 
-This repository does not have an open source license. All rights to the code and original materials are reserved.
+- **Software code:** Original application code authored by Julian Broniewski is licensed under the MIT License, within the scope stated in [`LICENSE`](LICENSE).
+- **Portfolio content:** Site and project copy, data, images, CVs, and other materials under `content/` are not covered by the MIT License. See [`CONTENT-RIGHTS.md`](CONTENT-RIGHTS.md).
+- **Third-party materials and trademarks:** These remain subject to their owners’ terms. See [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) and the font license in [`public/OFL`](public/OFL).
 
-If this repository is public on GitHub, GitHub’s Terms of Service allow other GitHub users to view and fork it through GitHub’s functionality. No additional permission to use, modify, or distribute the code or materials is granted.
-
-Third-party materials may be subject to their own rights and license terms. Information about the fonts’ license is available in [`public/OFL`](public/OFL).
+Making this repository public allows viewing and forking through GitHub under GitHub’s Terms of Service. It does not grant permission to reuse materials excluded from the software license or materials owned by third parties.

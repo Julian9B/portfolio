@@ -1,4 +1,4 @@
-import { projects } from '../data/projects.js'
+import { copyText, projects } from '../content.js'
 import Eyebrow from './Eyebrow.jsx'
 import './ProjectGrid.css'
 
@@ -6,8 +6,8 @@ export default function ProjectGrid() {
   return (
     <section className="projects" id="projects" aria-labelledby="projects-title">
       <div className="section-heading">
-        <Eyebrow>SELECTED WORK</Eyebrow>
-        <h2 id="projects-title">A few things I’ve brought to life.</h2>
+        <Eyebrow>{copyText.projects.eyebrow}</Eyebrow>
+        <h2 id="projects-title">{copyText.projects.heading}</h2>
       </div>
 
       <div className="projects-grid">

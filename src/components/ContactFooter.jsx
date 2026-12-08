@@ -1,4 +1,4 @@
-import { contactLinks, site } from '../data/site.js'
+import { contactLinks, copyText, site } from '../content.js'
 import Eyebrow from './Eyebrow.jsx'
 import ResumeDownload from './ResumeDownload.jsx'
 import './ContactFooter.css'
@@ -8,13 +8,14 @@ export default function ContactFooter({ activeProject }) {
     <footer className="contact-footer" id="contact" aria-labelledby="contact-title">
       <div className="contact-footer-main">
         <div className="contact-footer-copy">
-          <Eyebrow>HAVE SOMETHING IN MIND?</Eyebrow>
+          <Eyebrow>{copyText.contact.eyebrow}</Eyebrow>
           <h2 id="contact-title">
-            Let’s create <span className="headline-accent">together.</span>
+            {copyText.contact.headingPrefix}
+            <span className="headline-accent">{copyText.contact.headingAccent}</span>
           </h2>
         </div>
 
-        <nav className="contact-links" aria-label="Contact links">
+        <nav className="contact-links" aria-label={copyText.contact.linksLabel}>
           {contactLinks.map(({ label, href, external }) => (
             <a
               key={label}
@@ -36,7 +37,7 @@ export default function ContactFooter({ activeProject }) {
           <span>{site.year} {site.name.toUpperCase()}</span>
         </span>
         <a href={activeProject ? '#projects' : '#top'}>
-          {activeProject ? 'ALL PROJECTS ↑' : 'BACK TO TOP ↑'}
+          {activeProject ? copyText.contact.allProjectsLabel : copyText.contact.backToTopLabel}
         </a>
       </div>
     </footer>

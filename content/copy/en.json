@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "eyebrow": "DESIGNER & DEVELOPER",
+    "headingFirstLine": "Ready to create",
+    "headingSecondLine": "what comes",
+    "headingAccent": "next.",
+    "description": "I believe that every system should be organised, thoughtful and scalable, and that an appealing, intuitive and creative interface works wonders.",
+    "projectsAction": "What I work on",
+    "contactAction": "Get in touch",
+    "footerStatement": "VERSATILITY. DILIGENCE. COMMITMENT.",
+    "scrollAriaLabel": "Scroll to about section",
+    "scrollLabel": "SCROLL TO EXPLORE"
+  },
+  "about": {
+    "eyebrow": "ABOUT",
+    "heading": "Creating thoughtful software.",
+    "portraitAlt": "Portrait of Julian Broniewski",
+    "paragraphs": [
+      "I am a graduate of a technical high school with a specialization in programming. My primary areas of interest are C# and JavaScript technologies, though I am also keen on expanding my skills in other environments.",
+      "I view artificial intelligence as a powerful assistant, but I never entrust it with full control over a project — I believe that strategic decisions, creativity, and code review should all remain in human hands."
+    ]
+  },
+  "skills": {
+    "eyebrow": "SKILLS",
+    "heading": "Tools, languages, and AI I work with."
+  },
+  "projects": {
+    "eyebrow": "SELECTED WORK",
+    "heading": "A few things I’ve brought to life."
+  },
+  "projectDetails": {
+    "projectLabel": "PROJECT",
+    "timelineLabel": "TIMELINE",
+    "technologyLabel": "TECH STACK",
+    "overviewEyebrow": "OVERVIEW",
+    "overviewHeading": "The story behind it.",
+    "contributionEyebrow": "MY CONTRIBUTION",
+    "contributionHeading": "Made by me.",
+    "aiEyebrow": "AI USE",
+    "aiHeading": "AI as a tool."
+  },
+  "gallery": {
+    "eyebrow": "GALLERY",
+    "heading": "A closer look.",
+    "previousImageLabel": "Show previous image",
+    "nextImageLabel": "Show next image",
+    "chooseImageLabel": "Choose a gallery image",
+    "showImageLabel": "Show image {index}: {alt}"
+  },
+  "header": {
+    "homeLabel": "Portfolio home",
+    "closeMenuLabel": "Close navigation",
+    "openMenuLabel": "Open navigation",
+    "navigationLabel": "Main navigation",
+    "allProjectsLabel": "← All projects",
+    "navigationLinks": [
+      { "label": "About", "href": "#about" },
+      { "label": "Skills", "href": "#skills" },
+      { "label": "Projects", "href": "#projects" },
+      { "label": "Contact", "href": "#contact" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "HAVE SOMETHING IN MIND?",
+    "headingPrefix": "Let’s create ",
+    "headingAccent": "together.",
+    "linksLabel": "Contact links",
+    "allProjectsLabel": "ALL PROJECTS ↑",
+    "backToTopLabel": "BACK TO TOP ↑"
+  },
+  "resume": {
+    "headerLabel": "Resume",
+    "footerLabel": "Résumé PDF",
+    "languageChoiceLabel": "Choose a resume language"
+  }
+}
