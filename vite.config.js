@@ -60,5 +60,6 @@ function injectSiteMetadata() {
 }
 
 export default defineConfig({
+  base: '/portfolio/',
   plugins: [react(), injectSiteMetadata()],
 })
