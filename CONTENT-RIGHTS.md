@@ -6,6 +6,9 @@ photographs, renders, screenshots, profile imagery, CVs, and other materials
 under `content/` that Julian Broniewski owns or controls. These materials are
 not licensed for reuse by the MIT software license.
 
+The social preview image at `public/social-preview.png` is also portfolio
+content and is excluded from the MIT software license.
+
 The site reads its content from this directory at build time. Building the
 site does not change the license of that content when it is included in the
 generated output.

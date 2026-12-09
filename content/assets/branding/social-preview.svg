@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="large" cx="34%" cy="30%" r="96.2%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#24352A"/>
+      <stop offset="72%" stop-color="#1B2821"/>
+      <stop offset="100%" stop-color="#1B2821"/>
+    </radialGradient>
+    <radialGradient id="top" cx="35%" cy="30%" r="95.5%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#2A3526"/>
+      <stop offset="74%" stop-color="#202A20"/>
+      <stop offset="100%" stop-color="#202A20"/>
+    </radialGradient>
+    <radialGradient id="bottom" cx="35%" cy="30%" r="95.5%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#263638"/>
+      <stop offset="74%" stop-color="#1D2B2C"/>
+      <stop offset="100%" stop-color="#1D2B2C"/>
+    </radialGradient>
+  </defs>
+  <path fill="#111713" d="M0 0h1200v630H0z"/>
+
+  <circle cx="600" cy="315" r="203" fill="url(#large)"/>
+  <circle cx="774" cy="141" r="63.8" fill="url(#top)"/>
+  <circle cx="449" cy="467" r="87" fill="url(#bottom)"/>
+
+  <text x="600" y="290" fill="#ECEFE4" font-family="DM Sans, sans-serif" font-size="112" font-weight="500" text-anchor="middle" letter-spacing="-9.52">Ready to create</text>
+  <text x="600" y="401" fill="#ECEFE4" font-family="DM Sans, sans-serif" font-size="112" font-weight="500" text-anchor="middle" letter-spacing="-9.52">what comes <tspan fill="#BAC77E" font-family="Playfair Display, Georgia, serif" font-weight="500" font-style="italic">next.</tspan></text>
+</svg>

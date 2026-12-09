@@ -6,7 +6,10 @@
   "seo": {
     "title": "Julian Broniewski — Designer & Developer",
     "description": "Portfolio of Julian Broniewski, a designer and developer creating organised, thoughtful, and scalable software.",
-    "themeColor": "#111713"
+    "themeColor": "#111713",
+    "canonicalUrl": "https://julian9b.github.io/portfolio/",
+    "socialImage": "https://julian9b.github.io/portfolio/social-preview.png",
+    "socialImageAlt": "The text Ready to create what comes next over three dark green orbs."
   },
   "resumeVersions": [
     {

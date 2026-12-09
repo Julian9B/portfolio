@@ -17,6 +17,24 @@ function escapeHtml(value) {
 }
 
 function injectSiteMetadata() {
+  const { seo } = siteContent
+  const socialMetadata = [
+    ['og:type', 'website'],
+    ['og:url', seo.canonicalUrl],
+    ['og:title', seo.title],
+    ['og:description', seo.description],
+    ['og:image', seo.socialImage],
+    ['og:image:type', 'image/png'],
+    ['og:image:width', '1200'],
+    ['og:image:height', '630'],
+    ['og:image:alt', seo.socialImageAlt],
+    ['twitter:card', 'summary_large_image'],
+    ['twitter:title', seo.title],
+    ['twitter:description', seo.description],
+    ['twitter:image', seo.socialImage],
+    ['twitter:image:alt', seo.socialImageAlt],
+  ]
+
   return {
     name: 'inject-site-metadata',
     transformIndexHtml(html) {
@@ -41,7 +59,7 @@ function injectSiteMetadata() {
             tag: 'meta',
             attrs: {
               name: 'description',
-              content: escapeHtml(siteContent.seo.description),
+              content: siteContent.seo.description,
             },
             injectTo: 'head',
           },
@@ -49,10 +67,28 @@ function injectSiteMetadata() {
             tag: 'meta',
             attrs: {
               name: 'theme-color',
-              content: escapeHtml(siteContent.seo.themeColor),
+              content: seo.themeColor,
             },
             injectTo: 'head',
           },
+          {
+            tag: 'link',
+            attrs: {
+              rel: 'canonical',
+              href: seo.canonicalUrl,
+            },
+            injectTo: 'head',
+          },
+          ...socialMetadata.map(([property, content]) => ({
+            tag: 'meta',
+            attrs: {
+              ...(property.startsWith('og:')
+                ? { property }
+                : { name: property }),
+              content,
+            },
+            injectTo: 'head',
+          })),
         ],
       }
     },
