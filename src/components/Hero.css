@@ -1,12 +1,12 @@
 .hero {
   position: relative;
   display: grid;
-  height: calc(100svh - var(--header-height));
-  min-height: min(740px, calc(100svh - var(--header-height)));
+  grid-template-rows: minmax(min-content, 1fr) auto;
+  min-height: calc(100svh - var(--header-height));
   grid-template-columns: 1fr;
   align-items: center;
   justify-items: center;
-  padding: 38px 0 70px;
+  padding: 38px 0 24px;
   text-align: center;
 }
 
@@ -14,7 +14,11 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  width: min(90vw, 620px, max(0px, calc(100svh - 220px)));
+  width: min(
+    90vw,
+    620px,
+    max(0px, calc(100svh - var(--header-height) - 48px))
+  );
   aspect-ratio: 1;
   pointer-events: none;
   transform: translate(-50%, -50%);
@@ -69,6 +73,7 @@
 .hero-copy {
   position: relative;
   z-index: 1;
+  grid-row: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -91,11 +96,10 @@
 }
 
 .hero-footer {
-  position: absolute;
+  position: relative;
+  grid-row: 2;
+  justify-self: stretch;
   z-index: 1;
-  right: 0;
-  bottom: 34px;
-  left: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -120,16 +124,10 @@
   font-size: 14px;
 }
 
-@media (min-width: 1500px) {
-  .hero {
-    min-height: min(820px, calc(100svh - var(--header-height)));
-  }
-}
-
 @media (max-width: 900px) {
   .hero {
     min-height: calc(100svh - var(--header-height));
-    padding-top: 40px;
+    padding: 40px 0 24px;
   }
 }
 
@@ -137,7 +135,7 @@
   .hero {
     min-height: calc(100svh - 77px);
     align-content: center;
-    padding: 38px 0 92px;
+    padding: 38px 0 24px;
   }
 
   .hero-description {
@@ -151,7 +149,7 @@
   }
 
   .hero-footer {
-    bottom: 22px;
+    margin-top: 12px;
   }
 
   .hero-footer > span {
@@ -172,7 +170,7 @@
 @media (max-height: 700px) and (min-width: 621px) {
   .hero {
     padding-top: 20px;
-    padding-bottom: 55px;
+    padding-bottom: 16px;
   }
 
   .hero-description {
@@ -185,14 +183,14 @@
   }
 
   .hero-footer {
-    bottom: 16px;
+    margin-top: 12px;
   }
 }
 
 @media (max-height: 680px) and (max-width: 620px) {
   .hero {
     padding-top: 22px;
-    padding-bottom: 66px;
+    padding-bottom: 12px;
   }
 
   .hero-description {
@@ -205,6 +203,6 @@
   }
 
   .hero-footer {
-    bottom: 12px;
+    margin-top: 10px;
   }
 }
