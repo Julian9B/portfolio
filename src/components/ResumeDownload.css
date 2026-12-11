@@ -103,6 +103,11 @@
     font-size: 14px;
   }
 
+  .header-nav .resume-options {
+    right: auto;
+    left: 0;
+  }
+
   .contact-links .resume-dropdown {
     width: 100%;
   }
